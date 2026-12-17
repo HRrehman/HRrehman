@@ -34,7 +34,6 @@ I’m a full-stack web developer from Lahore with **6+ years** of experience and
 |---|---|---|
 | **[LeadsFyndr](https://leadsfyndr.com)** | AI lead generation SaaS: Google Maps lead search, AI website audits with PDF reports, AI-written outreach, paid plans | React · Python · AI APIs |
 | **[habiburrehman.tech](https://habiburrehman.tech)** | My portfolio and blog with a custom admin dashboard, SMTP email flows and full technical SEO | Next.js 16 · Payload CMS · Turso · Vercel |
-| **[habiburrehman.cv](https://habiburrehman.cv)** | Interactive CV on its own domain with a branded two-page PDF | Next.js · Playwright |
 | **2,000+ client sites** | Business websites, stores, LMS and membership platforms for 1,500+ clients | WordPress · WooCommerce · Elementor Pro |
 
 > Most of my work is client work in private repositories. Happy to walk you through code and case studies on a call.
