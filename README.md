@@ -1,21 +1,56 @@
-# 💫 About Me:
-I’m Habib ur Rehman, a Senior WordPress Developer with 4+ years of experience building scalable websites, SaaS platforms, and AI-powered systems. I’m currently working on legal tech platforms like Pakistan Law Bot, Stripe-based marketplaces, and automation-driven web products, and I’m open to collaborating on SaaS, AI tools, fintech, and high-impact digital platforms. I’m always looking to improve growth strategies, SaaS marketing, and monetization of AI products, while currently learning advanced AI automation, Stripe workflows, and scalable SaaS architecture. You can ask me about WordPress, Elementor, Stripe, AI integration, automation, or how to turn ideas into profitable online platforms, fun fact: I love building complete digital businesses, not just websites. 🚀
+<a href="https://habiburrehman.tech"><img src="./assets/banner.png" alt="Habib ur Rehman, Full-Stack Web Developer" width="100%"></a>
 
+<p align="center">
+  <a href="https://habiburrehman.tech"><img src="https://img.shields.io/badge/Website-habiburrehman.tech-ee6018?style=flat-square&labelColor=0f241a" alt="Website"></a>
+  <a href="https://habiburrehman.cv"><img src="https://img.shields.io/badge/CV-habiburrehman.cv-ee6018?style=flat-square&labelColor=0f241a" alt="CV"></a>
+  <a href="https://linkedin.com/in/habibrrehman"><img src="https://img.shields.io/badge/LinkedIn-habibrrehman-14361f?style=flat-square&logo=linkedin&logoColor=white&labelColor=0f241a" alt="LinkedIn"></a>
+  <a href="https://instagram.com/habiburrehman.tech"><img src="https://img.shields.io/badge/Instagram-habiburrehman.tech-14361f?style=flat-square&logo=instagram&logoColor=white&labelColor=0f241a" alt="Instagram"></a>
+  <a href="https://facebook.com/habiburrehman.tech"><img src="https://img.shields.io/badge/Facebook-habiburrehman.tech-14361f?style=flat-square&logo=facebook&logoColor=white&labelColor=0f241a" alt="Facebook"></a>
+  <a href="https://x.com/habib_ur_rehmen"><img src="https://img.shields.io/badge/X-habib__ur__rehmen-14361f?style=flat-square&logo=x&logoColor=white&labelColor=0f241a" alt="X"></a>
+  <a href="mailto:habib@habiburrehman.tech"><img src="https://img.shields.io/badge/Email-habib@habiburrehman.tech-14361f?style=flat-square&logo=maildotru&logoColor=white&labelColor=0f241a" alt="Email"></a>
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Mr.HRrehman) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/habib_r_rehman) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/habibrrehman) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/hrrehmen) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Habib-ur-Rehman-817) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/habib_ur_rehmen) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@VUTechGeek) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:habib.naveed519@gmail.com) 
+## Hi, I’m Habib 👋
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HRrehman&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HRrehman&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HRrehman&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I’m a full-stack web developer from Lahore with **6+ years** of experience and **2,000+ projects** delivered for clients in the US, UK, Europe and the Gulf. I grew up in WordPress and WooCommerce, led development at Pixelpk Technologies for nearly six years, and now work independently: fast business websites, custom React and Next.js web apps, and AI automations that take repetitive work off a team’s plate.
 
-### ✍️ Quote of the Day
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 🔭 Building **[LeadsFyndr](https://leadsfyndr.com)**, my AI lead-generation and website-audit SaaS
+- 🌱 Going deeper into AI agents, n8n workflows and Next.js at scale
+- 🤝 Open to **freelance projects**, **agency white-label work** and **remote full-stack roles**
+- 🎓 I also mentor developers 1:1 on WordPress, pricing and landing international clients
 
----
-[![](https://visitcount.itsvg.in/api?id=HRrehman&icon=0&color=0)](https://visitcount.itsvg.in)
+## What I build
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| | |
+|---|---|
+| **WordPress & eCommerce** | Custom themes and plugins, WooCommerce and Shopify stores, Elementor Pro sites your team can edit |
+| **Custom web apps** | Client portals, admin dashboards, booking and order systems, SaaS MVPs with auth, roles and Stripe |
+| **AI automation** | Instant lead replies, chatbots trained on your content, CRM flows with OpenAI, Claude, n8n and Make |
+| **Speed & SEO** | Core Web Vitals, caching and CDN, technical SEO and schema for slow or broken sites |
+
+## Featured work
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[LeadsFyndr](https://leadsfyndr.com)** | AI lead generation SaaS: Google Maps lead search, AI website audits with PDF reports, AI-written outreach, paid plans | React · Python · AI APIs |
+| **[habiburrehman.tech](https://habiburrehman.tech)** | My portfolio and blog with a custom admin dashboard, SMTP email flows and full technical SEO | Next.js 16 · Payload CMS · Turso · Vercel |
+| **[habiburrehman.cv](https://habiburrehman.cv)** | Interactive CV on its own domain with a branded two-page PDF | Next.js · Playwright |
+| **2,000+ client sites** | Business websites, stores, LMS and membership platforms for 1,500+ clients | WordPress · WooCommerce · Elementor Pro |
+
+> Most of my work is client work in private repositories. Happy to walk you through code and case studies on a call.
+
+## Tech I use daily
+
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress,php,js,ts,react,nextjs,nodejs,tailwind&theme=dark" alt="WordPress, PHP, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind">
+  <br>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vercel,cloudflare,git,github,figma,postman&theme=dark" alt="MySQL, SQLite, Vercel, Cloudflare, Git, GitHub, Figma, Postman">
+</p>
+
+Also: WooCommerce · Shopify · Elementor Pro · Payload CMS · Stripe · OpenAI · Claude · n8n · Make · Zapier
+
+## Let’s work together
+
+Have a website that isn’t bringing you clients, or an idea you want shipped? **[Send me a message](https://habiburrehman.tech/contact)** and I’ll reply with a free audit or a clear plan.
+
+<p align="center"><sub>hur<b>.</b> · Lahore, Pakistan · working with clients worldwide</sub></p>
