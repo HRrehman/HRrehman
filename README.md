@@ -21,7 +21,7 @@ I’m a full-stack web developer from Lahore with **6+ years** of experience and
 
 ## What I build
 
-| | |
+| Service | What you get |
 |---|---|
 | **WordPress & eCommerce** | Custom themes and plugins, WooCommerce and Shopify stores, Elementor Pro sites your team can edit |
 | **Custom web apps** | Client portals, admin dashboards, booking and order systems, SaaS MVPs with auth, roles and Stripe |
