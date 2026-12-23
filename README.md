@@ -12,7 +12,7 @@
 
 ## Hi, I’m Habib 👋
 
-I’m a full-stack web developer from Lahore with **6+ years** of experience and **2,000+ projects** delivered for clients in the US, UK, Europe and the Gulf. I grew up in WordPress and WooCommerce, led development at Pixelpk Technologies for nearly six years, and now work independently: fast business websites, custom React and Next.js web apps, and AI automations that take repetitive work off a team’s plate.
+I’m a full-stack web developer with **6+ years** of experience and **2,000+ projects** delivered for clients in the US, UK, Europe and the Gulf. I grew up in WordPress and WooCommerce, led development at Pixelpk Technologies for nearly six years, and now work independently: fast business websites, custom React and Next.js web apps, and AI automations that take repetitive work off a team’s plate.
 
 - 🔭 Building **[LeadsFyndr](https://leadsfyndr.com)**, my AI lead-generation and website-audit SaaS
 - 🌱 Going deeper into AI agents, n8n workflows and Next.js at scale
@@ -52,4 +52,4 @@ Also: WooCommerce · Shopify · Elementor Pro · Payload CMS · Stripe · OpenAI
 
 Have a website that isn’t bringing you clients, or an idea you want shipped? **[Send me a message](https://habiburrehman.tech/contact)** and I’ll reply with a free audit or a clear plan.
 
-<p align="center"><sub>hur<b>.</b> · Lahore, Pakistan · working with clients worldwide</sub></p>
+<p align="center"><sub>hur<b>.</b> · working with clients worldwide</sub></p>
