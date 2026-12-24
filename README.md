@@ -11,7 +11,7 @@
 
 ## Hi, I’m Habib 👋
 
-I’m a full-stack web developer with **6+ years** of experience and **2,000+ projects** delivered for clients in the US, UK, Europe and the Gulf. I grew up in WordPress and WooCommerce, led development at Pixelpk Technologies for nearly six years, and now work independently: fast business websites, custom React and Next.js web apps, and AI automations that take repetitive work off a team’s plate.
+I’m a full-stack web developer with **6+ years** of experience and **2,000+ projects** delivered for clients in the US, UK, Europe and the Gulf. That includes nearly six years leading WordPress development at Pixelpk Technologies. Today I cover the full stack: fast business websites, custom React and Next.js web apps, and AI automations that take repetitive work off a team’s plate.
 
 - 🔭 Building **[LeadsFyndr](https://leadsfyndr.com)**, my AI lead-generation and website-audit SaaS
 - 🌱 Going deeper into AI agents, n8n workflows and Next.js at scale
