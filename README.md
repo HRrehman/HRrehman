@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://habiburrehman.tech"><img src="https://img.shields.io/badge/Website-habiburrehman.tech-ee6018?style=flat-square&labelColor=0f241a" alt="Website"></a>
-  <a href="https://habiburrehman.cv"><img src="https://img.shields.io/badge/CV-habiburrehman.cv-ee6018?style=flat-square&labelColor=0f241a" alt="CV"></a>
   <a href="https://linkedin.com/in/habibrrehman"><img src="https://img.shields.io/badge/LinkedIn-habibrrehman-14361f?style=flat-square&logo=linkedin&logoColor=white&labelColor=0f241a" alt="LinkedIn"></a>
   <a href="https://instagram.com/habiburrehman.tech"><img src="https://img.shields.io/badge/Instagram-habiburrehman.tech-14361f?style=flat-square&logo=instagram&logoColor=white&labelColor=0f241a" alt="Instagram"></a>
   <a href="https://facebook.com/habiburrehman.tech"><img src="https://img.shields.io/badge/Facebook-habiburrehman.tech-14361f?style=flat-square&logo=facebook&logoColor=white&labelColor=0f241a" alt="Facebook"></a>
